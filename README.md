@@ -21,13 +21,7 @@ This README summarizes the build process, required components, and setup steps d
 - Raspberry Pi OS Lite  
 - SSH enabled via `ssh` file on boot partition  
 - Wi‑Fi preconfigured via `wpa_supplicant.conf`  
-- Pentesting tools such as:
-  - `nmap`
-  - `bettercap`
-  - `aircrack-ng`
-  - `hcxdumptool`
-  - `responder`
-  - Custom scripts
+
 
 ---
 
@@ -45,5 +39,8 @@ This README summarizes the build process, required components, and setup steps d
 - SSH into the device:
   ```bash
   ssh pi@raspberrypi.local
+  ```
+
+  
 
 
