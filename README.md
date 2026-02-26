@@ -41,6 +41,10 @@ This README summarizes the build process, required components, and setup steps d
   ssh pi@raspberrypi.local
   ```
 
-  
+  ### 3. Update & Install Tools
+  ```bash
+  sudo apt update && sudo apt upgrade -y
+  sudo apt install nmap aircrack-ng bettercap hcxdumptool git python3-pip -y
+  ```
 
 
