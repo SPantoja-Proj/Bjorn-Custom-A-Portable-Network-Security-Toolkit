@@ -6,10 +6,10 @@ This README summarizes the build process, required components, and setup steps d
 ---
 
 ## 📦 Hardware Requirements
-- Raspberry Pi Zero 2 W (recommended) or Pi Zero W  
+- Raspberry Pi Zero 2 WH (recommended) or Pi Zero WH  
 - MicroSD card (16GB or larger)  
 - USB OTG adapter or USB hat  
-- Small touchscreen or e‑ink display (optional)  
+- Small touchscreen or e‑ink display (optional)(what i use)  
 - 3D‑printed case (Bjorn enclosure)  
 - Portable power bank or LiPo battery  
 - Micro USB cable  
