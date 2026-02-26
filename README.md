@@ -47,4 +47,30 @@ This README summarizes the build process, required components, and setup steps d
   sudo apt install nmap aircrack-ng bettercap hcxdumptool git python3-pip -y
   ```
 
+  ### 4. Configure Bettercap
+  ```bash
+  sudo bettercap -eval "set api.rest on; api.rest.server"
+  ```
+
+ ### 5. Add Custom Scripts
+  ```bash
+  git clone https://github.com/<your-repo>/bjorn-scripts.git
+  ```
+
+ ### 6. Assemble the Case
+- Print the Bjorn enclosure (STL files from the video description).
+-Mount the Pi, screen, and battery.
+-Close the case and test power‑on behavior.
+
+---
+
+### Credits
+
+
+---
+
+If you want, more info :
+
+- The Cyber Mentor tutorial - https://www.youtube.com/watch?v=1rKBnZx243o
+- the project GitHub - https://github.com/infinition/Bjorn
 
